@@ -5,21 +5,21 @@
 class Connect < Formula
   desc "Dioad Connect is an SNI based TCP reverse tunnel that provides end-to-end encrypted traffic whereever you need it."
   homepage "https://dioad.com/"
-  version "0.91.0"
+  version "0.92.0"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://releases.lab.dioad.net/data/connect/0.91.0/connect_darwin_amd64.zip", using: CurlDownloadStrategy
-    sha256 "515782f6f53f80c9194c904c4b4247fb3ec98b7f73e153867e7cdc6bdb58cd25"
+    url "https://releases.lab.dioad.net/data/connect/0.92.0/connect_darwin_amd64.zip", using: CurlDownloadStrategy
+    sha256 "0df97046ed2aed409f3b8d0395bc06f6e4f7ac5de7a10da7e5de61dd6638098e"
 
     define_method(:install) do
       bin.install "connect"
     end
   end
   if Hardware::CPU.arm?
-    url "https://releases.lab.dioad.net/data/connect/0.91.0/connect_darwin_arm64.zip", using: CurlDownloadStrategy
-    sha256 "02064510e0e52a2b72d1af93d7fc071a4787fffc15f63ac18698f4d43461612b"
+    url "https://releases.lab.dioad.net/data/connect/0.92.0/connect_darwin_arm64.zip", using: CurlDownloadStrategy
+    sha256 "dfa611dd683f0dcd885b036564643f4e88e27e4be0adf7bf76fe704bef300fb5"
 
     define_method(:install) do
       bin.install "connect"
