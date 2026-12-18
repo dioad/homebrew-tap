@@ -5,21 +5,21 @@
 class Eventbroker < Formula
   desc "HTTP event broker with CloudEvents, SSE, and webhook support"
   homepage "https://dioad.com/"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://releases.lab.dioad.net/data/eventbroker/0.10.0/eventbroker_darwin_amd64.zip", using: CurlDownloadStrategy
-    sha256 "52bbce9a884bdcc545d6f8d800714f6262e4d5166fd894b5e151d735e64b7c40"
+    url "https://releases.lab.dioad.net/data/eventbroker/0.10.1/eventbroker_darwin_amd64.zip", using: CurlDownloadStrategy
+    sha256 "16dbf45a1a19e83a45668638ca52da63d22b90051e3465926d5e71ecc9fea955"
 
     define_method(:install) do
       bin.install "eventbroker"
     end
   end
   if Hardware::CPU.arm?
-    url "https://releases.lab.dioad.net/data/eventbroker/0.10.0/eventbroker_darwin_arm64.zip", using: CurlDownloadStrategy
-    sha256 "0b724fe4412d2c2cf1af551db2cb7d29f3864fc7d35f7daf50d31f018d20e81f"
+    url "https://releases.lab.dioad.net/data/eventbroker/0.10.1/eventbroker_darwin_arm64.zip", using: CurlDownloadStrategy
+    sha256 "48a9fbd057c7752bb9b84b4e3a5c818483f1eb977e07e679317790de5104c650"
 
     define_method(:install) do
       bin.install "eventbroker"
